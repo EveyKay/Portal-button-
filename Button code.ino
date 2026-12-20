@@ -20,18 +20,18 @@ void setup() {
   // HID Keyboard
   Keyboard.begin();
 }
- // Presses shortcut keys, control+shift+p+l , feel free to change if it is already a shortcut on your computer
+ // Presses shortcut keys, control+shift+p+Leftalt , feel free to change if it is already a shortcut on your computer
 void loop() {
   button.update();
   if (button.pressed()) {
     ledState = !ledState;
     digitalWrite(LED_BUILTIN, ledState);
     Keyboard.press(KEY_LEFT_CTRL);
-    Keyboard.press(KEY_LEFT_SHIFT): 
-    Keyboard.press('p'); 
-    Keyboard.press(KEY_LEFT_ALT);
+    Keyboard.press(KEY_LEFT_SHIFT);
+    Keyboard.press(KEY_LEFT_ALT); 
+    Keyboard.press('p');
     delay(50);
-    Keyboard.releaseALL();
+    Keyboard.releaseAll();
 
   }
 }
