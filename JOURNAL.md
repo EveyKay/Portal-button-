@@ -6,7 +6,7 @@
 > [!NOTE]
 > This devlog is mirrored from [Half Life](https://halflife.hackclub.com) ([open the project](https://halflife.hackclub.com/projects/gbrbehodt3nit75np31h44hk)). Editing it here will not change the platform's copy, and the next sync overwrites this file.
 
-> When the button is launched, it started up portal 2 on my computer!
+> When the button is launched, it started up portal 2 on my computer! I have three d modeled the three d model myself, and it runs on a raspberry  pi pico.
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ I learned a lot while researching for this project specifically that some microc
 
 ![11831](https://halflife.hackclub-assets.com/sessions/8PxktBTCGe7mPs4dSn1M9C3sxWoVNpfI/300999e75fa2850f61940166530177a9f7b6c38b2041adb61eb33c39bb195203.jpg)
 
-![11830](https://halflife.hackclub-assets.com/sessions/8PxktBTCGe7mPs4dSn1M9C3sxWoVNpfI/8ad74bfa4a8bbce04717b1cb23027939472100f0b31fa79d0cc48841a1367c34.jpg)
+![11830](https://halflife.hackclub-assets.com/sessions/8PxktBTCGe7mPs4dSn1M9C3sxWoVNpfI/8ad74bfa4a8bbce04717b1cb23027939472100f0b31fa79d0cc48841a1367c34.jpg) 
 The session is kind of a bunch of days put together, first of all, I made the portal button I used onshape to cad it. Giving an organic looking kind of decorative shape is pretty hard on onshape, but I was able to do it fine it just took me a while longer. Then, I painted the model in bamboo lab. This was the first time i've ever painted a model to be different colors. If you look at the lines between the different pieces on the portal button, they aren't the cleanest. I printed out the portal button. Because I was really curious how well my door was gonna work. And how well the button was going to fit into it, but it fits fine. Everything works well. Then, I put a shortcut to portal 2 on my computer and then set shortcut keys for it too, lastly, I encoded the button I wrote the code just straight and github. I am assuming that's not the best way to do it, but that's what I did. Basically, the code says. When the button is pressed, then it will press the buttons that I set as a shortcut. All at the same time so then that should trigger the shortcut. And then launch the game.
 
 ![11840](https://halflife.hackclub-assets.com/sessions/8PxktBTCGe7mPs4dSn1M9C3sxWoVNpfI/a29ff7386a3cc414555c4cf5aedaf6b64c83627d31d5bfc949ecbceaeb20473f.jpg)
